@@ -1,4 +1,4 @@
-🌤 Weather App – Project Overview (English)
+🌤 Weather App 
 
 This Weather App is a simple and interactive web application that allows users to check the current weather of any city in the world. The user can type a city name, and the app instantly fetches real-time weather data from the OpenWeatherMap API. It displays important details such as:
 
